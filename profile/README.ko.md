@@ -6,11 +6,11 @@
 
 ---
 
-## 🌟 대표 프로젝트: [s2-util](https://github.com/devers2/s2-util) & [s2-validator](https://github.com/devers2/s2-util/tree/main/s2-validator)
+## 🌟 대표 프로젝트: [s2-util](https://github.com/devershq/s2-util) & [s2-validator](https://github.com/devershq/s2-util/tree/main/s2-validator)
 
 [![Maven Central](https://img.shields.io/maven-central/v/io.github.devers2/s2-validator?color=brightgreen&label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.devers2/s2-validator)
 [![Java 17+](https://img.shields.io/badge/Java-17%2B-blue?logo=openjdk)](https://openjdk.org/)
-[![License](https://img.shields.io/badge/License-Apache%202.0-orange.svg)](https://github.com/devers2/s2-util/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/License-Apache%202.0-orange.svg)](https://github.com/devershq/s2-util/blob/main/LICENSE)
 
 > **"백엔드 DTO에도 정규식 쓰고, 프론트엔드 JS에도 똑같은 검증 코드를 또 짜고 계신가요?"**
 > **"비밀번호 확인이나 조건부 필수값 때문에 복잡한 어노테이션을 만드느라 지치셨나요?"**
@@ -66,8 +66,8 @@ model.addAttribute("rules", S2BindValidator.context("signUp", this::signUpRules)
 
 🔗 **단계별로 더 깊이 살펴보기:**
 
-- 🏛️ **[s2-util 통합 저장소 방문하기 →](https://github.com/devers2/s2-util)**: 전체 유틸리티 제품군(`s2-core`, `s2-validator`, `s2-jpa`) 개요 및 통합 시작 가이드
-- 📖 **[s2-validator 상세 가이드 보기 →](https://github.com/devers2/s2-util/tree/main/s2-validator)**: 30여 종 전체 규칙 목록, Spring MVC 연동, Thymeleaf/HTML 프론트엔드 연동 튜토리얼
+- 🏛️ **[s2-util 통합 저장소 방문하기 →](https://github.com/devershq/s2-util)**: 전체 유틸리티 제품군(`s2-core`, `s2-validator`, `s2-jpa`) 개요 및 통합 시작 가이드
+- 📖 **[s2-validator 상세 가이드 보기 →](https://github.com/devershq/s2-util/tree/main/s2-validator)**: 30여 종 전체 규칙 목록, Spring MVC 연동, Thymeleaf/HTML 프론트엔드 연동 튜토리얼
 
 ---
 
@@ -75,12 +75,12 @@ model.addAttribute("rules", S2BindValidator.context("signUp", this::signUpRules)
 
 | 프로젝트 / 모듈                                                                               | 설명                                                                             |                              저장소                               |
 | :-------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------- | :---------------------------------------------------------------: |
-| **[`s2-validator`](https://github.com/devers2/s2-util/tree/main/s2-validator)**               | ⭐ 서버·클라이언트 통합 유효성 검증 엔진 & Spring 바인딩 통합                    |          [`s2-util`](https://github.com/devers2/s2-util)          |
-| **[`s2-validator-plugin`](https://github.com/devers2/s2-util/tree/main/s2-validator-plugin)** | Gradle 정적 분석 플러그인 — DTO 필드 오타 및 체이닝 누락(죽은 코드) 감지         |          [`s2-util`](https://github.com/devers2/s2-util)          |
-| **[`s2-core`](https://github.com/devers2/s2-util/tree/main/s2-core)**                         | 고성능 Java 유틸리티 툴킷 (MethodHandle 리플렉션, W-TinyLFU 캐시, 날짜, 문자열)  |          [`s2-util`](https://github.com/devers2/s2-util)          |
-| **[`s2-jpa`](https://github.com/devers2/s2-util/tree/main/s2-jpa)**                           | SQL 인젝션 방어형 플루언트 동적 JPQL 쿼리 빌더                                   |          [`s2-util`](https://github.com/devers2/s2-util)          |
-| **[`s2-support`](https://github.com/devers2/s2-support)**                                     | 실무 애플리케이션 보조 라이브러리 (페이징, 파일/SFTP 관리, Spring 컨텍스트 유틸) |       [`s2-support`](https://github.com/devers2/s2-support)       |
-| **[`s2-build-support`](https://github.com/devers2/s2-build-support)**                         | 라이선스·저작권·배포 자동화를 위한 Gradle 컨벤션 플러그인                        | [`s2-build-support`](https://github.com/devers2/s2-build-support) |
+| **[`s2-validator`](https://github.com/devershq/s2-util/tree/main/s2-validator)**               | ⭐ 서버·클라이언트 통합 유효성 검증 엔진 & Spring 바인딩 통합                    |          [`s2-util`](https://github.com/devershq/s2-util)          |
+| **[`s2-validator-plugin`](https://github.com/devershq/s2-util/tree/main/s2-validator-plugin)** | Gradle 정적 분석 플러그인 — DTO 필드 오타 및 체이닝 누락(죽은 코드) 감지         |          [`s2-util`](https://github.com/devershq/s2-util)          |
+| **[`s2-core`](https://github.com/devershq/s2-util/tree/main/s2-core)**                         | 고성능 Java 유틸리티 툴킷 (MethodHandle 리플렉션, W-TinyLFU 캐시, 날짜, 문자열)  |          [`s2-util`](https://github.com/devershq/s2-util)          |
+| **[`s2-jpa`](https://github.com/devershq/s2-util/tree/main/s2-jpa)**                           | SQL 인젝션 방어형 플루언트 동적 JPQL 쿼리 빌더                                   |          [`s2-util`](https://github.com/devershq/s2-util)          |
+| **[`s2-support`](https://github.com/devershq/s2-support)**                                     | 실무 애플리케이션 보조 라이브러리 (페이징, 파일/SFTP 관리, Spring 컨텍스트 유틸) |       [`s2-support`](https://github.com/devershq/s2-support)       |
+| **[`s2-build-support`](https://github.com/devershq/s2-build-support)**                         | 라이선스·저작권·배포 자동화를 위한 Gradle 컨벤션 플러그인                        | [`s2-build-support`](https://github.com/devershq/s2-build-support) |
 
 ---
 
